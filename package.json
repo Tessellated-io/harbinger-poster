@@ -19,7 +19,7 @@
     "blakejs": "^1.1.0",
     "bs58check": "^2.1.2",
     "conseiljs": "5.0.3-beta.2",
-    "secp256k1": "^4.0.1",
+    "secp256k1": "^5.0.2",
     "serverless": "^1.79.0",
     "serverless-webpack": "^5.3.3",
     "ts-loader": "^8.0.1",
